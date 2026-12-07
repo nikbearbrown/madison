@@ -19,6 +19,17 @@ def package():
     headings = re.findall(r"^## ([a-z-]+)$", cards, re.M)
     if not routes or len(routes) != len(set(routes)) or sorted(routes) != sorted(headings):
         raise ValueError("Task names are missing, duplicated, or do not match workflow cards.")
+    tutorial_text = data["madison/references/tutorials.md"].decode()
+    tutorials = re.findall(r"^## ([a-z-]+)$", tutorial_text, re.M)
+    if sorted(tutorials) != sorted(routes):
+        raise ValueError("Every task needs exactly one pre-written tutorial.")
+    for route in tutorials:
+        case = re.search(rf"^## {route}\n(.*?)(?=^## |\Z)", tutorial_text, re.M | re.S).group(1)
+        for label in ("Task", "Example output", "Your check", "Figma route"):
+            if case.count(f"**{label}:**") != 1:
+                raise ValueError(f"{route}: expected exactly one tutorial field {label}.")
+        if f"`Madison tutorial {route}`" not in case:
+            raise ValueError(f"{route}: missing runnable tutorial phrase.")
     for heading in headings:
         card = re.search(rf"^## {heading}\n(.*?)(?=^## |\Z)", cards, re.M | re.S).group(1)
         for role in ("You decide", "AI helps", "You check"):
@@ -52,7 +63,7 @@ def main():
     else:
         DOWNLOAD.parent.mkdir(exist_ok=True)
         DOWNLOAD.write_bytes(expected)
-    print(f"Verified {routes} task routes, {files} packaged files, and human/AI checkpoints.")
+    print(f"Verified {routes} task routes with worked tutorials and Figma options, {files} packaged files, and human/AI checkpoints.")
 
 
 if __name__ == "__main__":

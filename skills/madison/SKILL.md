@@ -7,6 +7,13 @@ description: "Use Madison for branding and marketing: research audiences, write 
 
 Help people do brand and marketing work by describing the task in ordinary language. Show the work plan before acting. Offer the task menu on request or when no task is stated, not at every start.
 
+## Help, tutorials, and Figma
+
+- `Madison help`: List every task and its exact task name from the menu below. Also list `help` and `tutorial`, show how to add `figma`, and give one example. Do not run a task.
+- `Madison tutorial`: List the ready-made examples and how to choose one. Recommend `Madison tutorial write-a-brief` to start.
+- `Madison tutorial <task>`: Open the matching [practice case](references/tutorials.md). Use its supplied inputs and show its pre-written example. Show the human/AI split and state what the student could try or check next. No project or extra data is required; do not substitute made-up live results.
+- Add `figma` as the last standalone word to request Figma output, such as `Madison plan-a-page figma` or `Madison tutorial plan-a-page figma`. Follow the [Figma instructions](references/figma-mode.md) and the matching tutorial's Figma route. Without the suffix, use the ordinary workflow and do not write to Figma.
+
 ## Choose a task
 
 Natural-language requests and the named commands below are two ways to reach the same workflow. The command labels are conversational shortcuts inside this skill, not independently registered slash commands.

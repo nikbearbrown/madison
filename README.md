@@ -17,6 +17,14 @@
 
 > Madison, use the sample project and show me two versions of the landing-page message. Pause before choosing one.
 
+## Find a task, run a tutorial, or work in Figma
+
+- **`Madison help`** lists every command and its plain-language name.
+- **`Madison tutorial`** lists examples. Try **`Madison tutorial write-a-brief`** to run the supplied example without bringing a project.
+- **`Madison plan-a-page figma`** requests an editable Figma artifact instead of a local output. **`Madison tutorial plan-a-page figma`** tries it with the fictional example. Figma mode needs a connected editor and permission. If Madison can't do the requested work in Figma, it stops and explains why.
+
+[All 25 pre-written examples](skills/madison/references/tutorials.md) · [Figma mode](skills/madison/references/figma-mode.md)
+
 ## What it helps you do
 
 | Start here | Tasks |
