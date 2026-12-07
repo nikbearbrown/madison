@@ -43,3 +43,17 @@ For the class, start with the [short Chapter 0 exercise](skills/madison/referenc
 ## Rebuild the download
 
 Run `python3 scripts/package.py` from the repository. Use `python3 scripts/package.py --check` to validate that the committed download matches the skill source.
+
+## Related skills
+
+These are optional companion tools, not installed automatically. Live Figma actions need a supported client, the relevant tool access, and permission on the file.
+
+- [Figma Web Designer](https://github.com/nikbearbrown/figma-webdesigner): Audit and wireframe a website, then hand approved designs to a coding assistant.
+- [Figma App Designer](https://github.com/nikbearbrown/figma-appdesigner): Design mobile or app screens and map task, error, empty, and recovery states.
+- [Figma Data Visualization](https://github.com/nikbearbrown/figma-data-visualization): Build editable charts and dashboards with checked metrics and denominators.
+- [Figma to Infographics](https://github.com/nikbearbrown/figma-to-infographics): Turn sourced evidence into an editable visual explanation.
+- [Figma Slides](https://github.com/nikbearbrown/figma-slides): Build native, editable presentation decks with a presentation-rule check.
+- [Figma to Flowchart](https://github.com/nikbearbrown/figma-to-flowchart): Map workflows, schemas, and agent relationships in FigJam or Mermaid.
+- [Figma to Godot](https://github.com/nikbearbrown/figma-to-godot): Hand Figma frames and variables to Godot as UI scenes and themes; check what carries over.
+
+For guided practice, see the [Figma workshops](https://github.com/nikbearbrown/figma-workshops). For the semester course, see [Design Engineering](https://github.com/nikbearbrown/design-engineering).
